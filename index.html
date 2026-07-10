@@ -1,0 +1,965 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Cuando la Distancia Cuenta los Días, Mi Corazón los Convierte en Promesas</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Marcellus&family=Great+Vibes&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+
+background:
+radial-gradient(circle at top,#fffefc 0%,#fdf9ff 25%,#f7f2ff 55%,#f3ebff 75%,#efe4ff 100%);
+
+font-family:'Cormorant Garamond',serif;
+color:#55366f;
+overflow-x:hidden;
+line-height:2.15;
+
+}
+
+/*==========================
+FONDO CELESTIAL
+==========================*/
+
+body::before{
+
+content:"";
+position:fixed;
+inset:0;
+pointer-events:none;
+opacity:.55;
+
+background-image:
+
+radial-gradient(circle at 12% 18%,rgba(255,255,255,.95) 0 2px,transparent 3px),
+
+radial-gradient(circle at 84% 12%,rgba(255,255,255,.9) 0 2px,transparent 3px),
+
+radial-gradient(circle at 70% 40%,rgba(255,255,255,.85) 0 1.5px,transparent 2.5px),
+
+radial-gradient(circle at 20% 70%,rgba(255,255,255,.9) 0 2px,transparent 3px),
+
+radial-gradient(circle at 92% 82%,rgba(255,255,255,.85) 0 2px,transparent 3px),
+
+radial-gradient(circle at 40% 90%,rgba(255,255,255,.9) 0 2px,transparent 3px);
+
+animation:stars 15s linear infinite;
+
+}
+
+@keyframes stars{
+
+50%{
+
+transform:scale(1.02);
+opacity:.8;
+
+}
+
+}
+
+/*========================*/
+
+.container{
+
+width:min(920px,92%);
+margin:60px auto;
+position:relative;
+
+}
+
+/*========================*/
+
+.hero{
+
+position:relative;
+overflow:hidden;
+
+padding:90px 55px;
+
+background:
+
+linear-gradient(160deg,
+rgba(255,255,255,.96),
+rgba(250,245,255,.95));
+
+border-radius:36px;
+
+box-shadow:
+
+0 30px 90px rgba(118,63,171,.18),
+
+0 0 0 1px rgba(173,120,225,.18);
+
+}
+
+/* AUREOLA */
+
+.hero::before{
+
+content:"";
+
+position:absolute;
+
+width:700px;
+height:700px;
+
+background:
+
+radial-gradient(circle,
+rgba(214,181,255,.38),
+transparent 70%);
+
+top:-320px;
+left:50%;
+transform:translateX(-50%);
+
+}
+
+/* MARCO SUPERIOR */
+
+.hero::after{
+
+content:"❦";
+
+position:absolute;
+
+top:22px;
+left:50%;
+
+transform:translateX(-50%);
+
+font-size:42px;
+color:#b77eff;
+letter-spacing:10px;
+
+}
+
+/*========================*/
+
+.glow-ring{
+
+position:absolute;
+
+width:260px;
+height:260px;
+
+border-radius:50%;
+
+border:1px solid rgba(193,154,255,.35);
+
+top:-120px;
+right:-70px;
+
+animation:rotateRing 18s linear infinite;
+
+}
+
+.glow-ring::before{
+
+content:"";
+
+position:absolute;
+inset:18px;
+
+border-radius:50%;
+
+border:1px dashed rgba(207,172,255,.45);
+
+}
+
+@keyframes rotateRing{
+
+from{
+
+transform:rotate(0deg);
+
+}
+
+to{
+
+transform:rotate(360deg);
+
+}
+
+}
+
+/*========================*/
+
+.small-blessing{
+
+text-align:center;
+
+font-family:'Great Vibes',cursive;
+
+font-size:32px;
+
+color:#bc89ff;
+
+margin-bottom:25px;
+
+text-shadow:
+
+0 0 18px rgba(201,160,255,.45);
+
+}
+
+h1{
+
+font-family:'Marcellus',serif;
+
+font-size:48px;
+
+text-align:center;
+
+line-height:1.4;
+
+letter-spacing:2px;
+
+color:#6f3fa2;
+
+margin-bottom:28px;
+
+text-transform:uppercase;
+
+}
+
+.date{
+
+text-align:center;
+
+font-size:22px;
+
+letter-spacing:2px;
+
+color:#9670ba;
+
+margin-bottom:55px;
+
+}
+
+/*========================*/
+
+.divine-line{
+
+display:flex;
+justify-content:center;
+align-items:center;
+gap:18px;
+
+margin-bottom:55px;
+
+}
+
+.divine-line span{
+
+width:80px;
+height:1px;
+
+background:linear-gradient(to right,
+transparent,
+#c698ff,
+transparent);
+
+}
+
+.divine-line i{
+
+font-style:normal;
+font-size:24px;
+color:#c287ff;
+
+}
+
+/*========================*/
+
+.intro{
+
+position:relative;
+
+padding:45px;
+
+border-radius:28px;
+
+background:
+
+linear-gradient(180deg,
+rgba(255,255,255,.88),
+rgba(248,241,255,.88));
+
+border:1px solid rgba(201,169,255,.28);
+
+box-shadow:
+
+0 12px 35px rgba(154,107,205,.10);
+
+}
+
+.intro::before{
+
+content:"“";
+
+position:absolute;
+
+left:18px;
+top:-25px;
+
+font-size:100px;
+
+color:#ead6ff;
+
+font-family:'Great Vibes',cursive;
+
+}
+
+.intro p{
+
+font-size:31px;
+
+margin:22px 0;
+
+text-align:center;
+
+}
+
+/*========================*/
+
+.signature-love{
+
+font-family:'Great Vibes',cursive;
+
+font-size:48px;
+
+text-align:center;
+
+color:#8d57c6;
+
+margin-bottom:25px;
+
+}
+
+/*========================*/
+
+.section{
+
+margin-top:70px;
+
+padding:55px;
+
+background:
+
+rgba(255,255,255,.76);
+
+border-radius:32px;
+
+backdrop-filter:blur(10px);
+
+box-shadow:
+
+0 18px 45px rgba(129,78,185,.12);
+
+position:relative;
+
+overflow:hidden;
+
+}
+
+.section::before{
+
+content:"";
+
+position:absolute;
+
+width:500px;
+height:500px;
+
+border-radius:50%;
+
+background:
+
+radial-gradient(circle,
+rgba(222,199,255,.26),
+transparent 70%);
+
+top:-250px;
+left:-220px;
+
+}
+
+.section p{
+
+font-size:31px;
+
+margin:24px 0;
+
+text-align:center;
+
+position:relative;
+z-index:2;
+
+}
+
+/*========================*/
+
+.petals{
+
+position:absolute;
+inset:0;
+pointer-events:none;
+overflow:hidden;
+
+}
+
+.petals span{
+
+position:absolute;
+
+font-size:20px;
+
+animation:fall linear infinite;
+
+opacity:.22;
+
+}
+
+.petals span:nth-child(1){
+
+left:12%;
+animation-duration:13s;
+top:-10%;
+
+}
+
+.petals span:nth-child(2){
+
+left:34%;
+animation-duration:16s;
+top:-12%;
+
+}
+
+.petals span:nth-child(3){
+
+left:57%;
+animation-duration:15s;
+top:-15%;
+
+}
+
+.petals span:nth-child(4){
+
+left:79%;
+animation-duration:18s;
+top:-9%;
+
+}
+
+@keyframes fall{
+
+0%{
+
+transform:translateY(-30px) rotate(0deg);
+
+}
+
+100%{
+
+transform:translateY(1200px) rotate(360deg);
+
+}
+
+}
+
+strong{
+
+font-weight:600;
+color:#7a3eb8;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="hero">
+
+<div class="glow-ring"></div>
+
+<div class="petals">
+
+<span>❀</span>
+<span>✿</span>
+<span>❁</span>
+<span>❀</span>
+
+</div>
+
+<div class="small-blessing">
+Para el único amor que volvió eterno mi corazón
+</div>
+
+<h1>
+CUANDO LA DISTANCIA CUENTA LOS DÍAS,<br>
+MI CORAZÓN LOS CONVIERTE EN PROMESAS
+</h1>
+
+<div class="date">
+Jueves, 9 de julio del 2026 — Noche
+</div>
+
+<div class="divine-line">
+
+<span></span>
+<i>♡</i>
+<span></span>
+
+</div>
+
+<div class="signature-love">
+Mi amor...
+</div>
+
+<div class="intro">
+
+<p>
+Esta noche el cielo parece inmenso.
+</p>
+
+<p>
+No porque tenga más estrellas que ayer.
+</p>
+
+<p>
+Sino porque cada una de ellas me recuerda lo lejos que todavía están <strong>tus labios de los míos.</strong>
+</p>
+
+<p>
+Faltan apenas cuatro o cinco días.
+</p>
+
+<p>
+Qué curioso resulta decir <strong>"apenas"</strong>, cuando el corazón enamorado convierte cada minuto en un universo entero.
+</p>
+
+</div>
+
+<div class="section">
+
+<p>
+Jamás imaginé que un beso pudiera hacer tanta falta.
+</p>
+
+<p>
+Jamás pensé que pudiera extrañar el simple milagro de tenerte frente a mí, mirar tus ojos mientras sonríes sin darte cuenta, acariciar tu cabello con la delicadeza con la que se sostiene un sueño para que no despierte.
+</p>
+
+<p>
+Te extraño de una forma que las palabras apenas consiguen rozar.
+</p>
+
+<p>
+No es solamente la ausencia de tus abrazos.
+</p>
+
+<p>
+Es el silencio que dejan.
+</p>
+
+<p>
+Es el espacio vacío que aparece en mis manos cuando no encuentran las tuyas.
+</p>
+
+<p>
+Es la costumbre de imaginarte en cada rincón del día, incluso cuando sé que estás lejos.
+  </p>
+
+        <div class="divine-line">
+            <span></span>
+            <i>✧</i>
+            <span></span>
+        </div>
+
+        <div class="section">
+
+            <div class="section-title">
+                Los días también aprenden a enamorarse
+            </div>
+
+            <p>
+                Hay personas que cuentan los días mirando un calendario.
+            </p>
+
+            <p>
+                Yo los cuento imaginando el instante exacto en que volveré a encontrarte.
+            </p>
+
+            <p>
+                Imagino el momento en que nuestros ojos volverán a reconocerse entre tanta gente.
+            </p>
+
+            <p>
+                Imagino esa sonrisa tuya que siempre logra desarmar todas mis defensas.
+            </p>
+
+            <p>
+                Imagino cómo el mundo dejará de hacer ruido apenas pueda abrazarte otra vez.
+            </p>
+
+        </div>
+
+        <div class="ornament">
+            ❦ &nbsp;♡&nbsp; ❦
+        </div>
+
+        <div class="section">
+
+            <div class="section-title">
+                El lugar donde descansa mi alma
+            </div>
+
+            <p>
+                Y entonces comprendo algo hermoso...
+            </p>
+
+            <p>
+                No extraño solamente tus besos.
+            </p>
+
+            <p>
+                <strong>Extraño la paz que existe dentro de ellos.</strong>
+            </p>
+
+            <p>
+                Porque cuando tus labios encuentran los míos, todo parece acomodarse.
+            </p>
+
+            <p>
+                Las preocupaciones guardan silencio.
+            </p>
+
+            <p>
+                Los miedos se vuelven pequeños.
+            </p>
+
+            <p>
+                El tiempo deja de correr.
+            </p>
+
+            <p>
+                Y por unos segundos existe solamente ese universo diminuto donde tú y yo nos pertenecemos con la ternura más hermosa que he conocido.
+            </p>
+
+        </div>
+
+        <div class="divine-line">
+            <span></span>
+            <i>♡</i>
+            <span></span>
+        </div>
+
+        <div class="section">
+
+            <div class="section-title">
+                La memoria de un beso
+            </div>
+
+            <p>
+                A veces cierro los ojos e intento recordar exactamente cómo se siente uno de tus besos.
+            </p>
+
+            <p>
+                La forma en que el corazón acelera antes de acercarme.
+            </p>
+
+            <p>
+                La manera en que el aire parece desaparecer por un instante.
+            </p>
+
+            <p>
+                La sensación de que el mundo entero cabe entre la distancia de tus labios y los míos.
+            </p>
+
+            <p>
+                Entonces sonrío.
+            </p>
+
+            <p>
+                Porque sé que ese recuerdo muy pronto dejará de ser recuerdo.
+            </p>
+
+            <p>
+                Volverá a convertirse en presente.
+            </p>
+
+            <p>
+                Y qué felicidad tan inmensa saber que faltan unos pocos amaneceres para volver a sentir ese milagro.
+            </p>
+
+        </div>
+
+        <div class="ornament">
+            ✦ &nbsp;❀&nbsp; ✦
+        </div>
+
+        <div class="section">
+
+            <div class="section-title">
+                Un amor que jamás deja de crecer
+            </div>
+
+            <p>
+                Quiero confesarte algo.
+            </p>
+
+            <p>
+                Cada día que pasa te amo de una manera distinta.
+            </p>
+
+            <p>
+                No porque el amor cambie.
+            </p>
+
+            <p>
+                Sino porque encuentra nuevas formas de crecer.
+            </p>
+
+            <p>
+                Hoy te amo con la paciencia de quien espera.
+            </p>
+
+            <p>
+                Con la ilusión de quien cuenta las noches.
+            </p>
+
+            <p>
+                Con la certeza de quien sabe que ninguna distancia puede enfriar un corazón que decidió amarte para siempre.
+            </p>
+
+        </div>
+
+        <div class="divine-line">
+            <span></span>
+            <i>❤</i>
+            <span></span>
+        </div>
+
+        <div class="section">
+
+            <p>
+                Si pudiera hacer un trato con el tiempo, le pediría solamente una cosa.
+            </p>
+
+            <p>
+                Que corra deprisa hasta el momento en que vuelva a tenerte frente a mí.
+            </p>
+
+            <p>
+                Que acelere las horas.
+            </p>
+
+            <p>
+                Que acorte las noches.
+            </p>
+
+            <p>
+                Que convierta estos días en un simple suspiro.
+            </p>
+
+            <p>
+                Porque mis brazos ya aprendieron tu forma.
+            </p>
+
+            <p>
+                Y ahora sienten que les falta su lugar favorito.
+            </p>
+
+            <p>
+                Mis labios también tienen memoria.
+            </p>
+
+            <p>
+                Recuerdan el sabor de los tuyos como quien recuerda la melodía más hermosa que ha escuchado en toda su vida.
+            </p>
+
+            <p>
+                Y desde entonces ninguno ha querido olvidar.
+            </p>
+
+        </div>
+
+        <div class="divine-line">
+            <span></span>
+            <i>∞</i>
+            <span></span>
+        </div>
+
+        <div class="section">
+
+            <div class="section-title">
+                Donde siempre regresa mi corazón
+            </div>
+
+            <p>
+                <strong>Mi niña hermosa...</strong>
+            </p>
+
+            <p>
+                No existe distancia capaz de enseñarme a vivir sin extrañarte.
+            </p>
+
+            <p>
+                Al contrario.
+            </p>
+
+            <p>
+                Cada kilómetro solamente confirma cuánto significas para mí.
+            </p>
+
+            <p>
+                Cuánto necesito tu presencia.
+            </p>
+
+            <p>
+                Cuánto iluminas mi existencia sin siquiera proponértelo.
+            </p>
+
+            <p>
+                Eres el lugar donde mi corazón siempre quiere regresar.
+            </p>
+
+            <p>
+                Mi refugio favorito.
+            </p>
+
+            <p>
+                Mi calma después del caos.
+            </p>
+
+            <p>
+                Mi pensamiento más constante.
+            </p>
+
+            <p>
+                Mi casualidad preferida.
+            </p>
+
+            <p>
+                Mi bendición más hermosa.
+            </p>
+
+        </div>
+
+        <div class="ornament">
+            ✧ ✿ ♡ ✿ ✧
+        </div>
+
+        <div class="section final-section">
+
+            <div class="section-title">
+                La promesa que espera el próximo beso
+            </div>
+
+            <p>
+                Y mientras llega ese día en que vuelva a besarte, seguiré abrazándote con mis pensamientos.
+            </p>
+
+            <p>
+                Seguiré escribiéndote con el corazón abierto.
+            </p>
+
+            <p>
+                Seguiré soñando con ese instante en que nuestros labios vuelvan a encontrarse como si nunca hubieran estado separados.
+            </p>
+
+            <p>
+                Porque sé que cuando finalmente te tenga frente a mí...
+            </p>
+
+            <p>
+                No habrá prisa.
+            </p>
+
+            <p>
+                No habrá ruido.
+            </p>
+
+            <p>
+                No existirá el reloj.
+            </p>
+
+            <p>
+                <strong>Solo existirás tú...</strong>
+            </p>
+
+            <p>
+                Y existirá este hombre profundamente enamorado, dispuesto a perderse una vez más en el hogar más bonito que ha conocido:
+            </p>
+
+        </div>
+
+        <div class="love-altar">
+
+            <div class="halo"></div>
+
+            <div class="last-phrase">
+                El inmenso,<br>
+                dulce e inolvidable<br>
+                universo de tus besos.
+            </div>
+
+            <div class="heart">
+                💜
+            </div>
+
+        </div>
+
+        <footer>
+
+            <div class="footer-ornament">
+                ❦ ───────────── ♡ ───────────── ❦
+            </div>
+
+            <p class="footer-text">
+                Hay amores que se miden por el tiempo...
+                <br><br>
+                El mío se mide por todo lo que mi corazón es capaz de esperar con una sonrisa,
+                porque al final de cada noche siempre existe una certeza:
+                <br><br>
+                <strong>cada amanecer que pasa me acerca un poco más al milagro de volver a besarte.</strong>
+            </p>
+
+            <div class="footer-stars">
+                ✧ ✦ ✧ ❀ ✧ ✦ ✧
+            </div>
+
+        </footer>
+
+    </div>
+
+</body>
+
+</html>
